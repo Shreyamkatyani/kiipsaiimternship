@@ -52,7 +52,7 @@ python manage.py migrate
 
 5. Start the development server:
 ```bash
-python manage.py runserver 0.0.0.0:5000
+python manage.py runserver 5000
 ```
 
 The API will be available at `http://localhost:5000/api/`
